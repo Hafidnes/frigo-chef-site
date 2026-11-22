@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Frigo Chef — Cuisine avec ce qu'il y a dans ton frigo</title>
+  <meta name="description" content="Dis-moi ce qu'il y a dans ton frigo, je te dis quoi cuisiner ce soir. Application iOS anti-gaspi 100 % hors-ligne : scan code-barres & OCR Apple Vision, 140 recettes, studio de cuisson et plan de repas.">
+  <meta property="og:title" content="Frigo Chef — Ton assistant cuisine anti-gaspi sur iPhone">
+  <meta property="og:description" content="Inventaire fraîcheur, scan code-barres & OCR DLC, mode Chef Sauvetage, studio cuisson pas-à-pas et plan de repas. 100 % hors-ligne, zéro compte, zéro pub.">
+  <meta property="og:image" content="assets/screenshots/01-hero-frigo.png">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#FAF7F2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141513" media="(prefers-color-scheme: dark)">
+  <link rel="icon" type="image/png" href="assets/app-icon.png">
+  <link rel="apple-touch-icon" href="assets/app-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-icon" src="assets/app-icon.png" alt="Icône Frigo Chef" width="38" height="38">
+        <span>Frigo Chef</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigation principale">
+        <a href="#fonctionnalites">Fonctionnalités</a>
+        <a href="#apercu">Aperçu</a>
+        <a href="#tarifs">Tarifs</a>
+        <a href="#support">Support</a>
+        <a href="privacy.html">Confidentialité &amp; Consentement</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Basculer le thème clair ou sombre">
+          <span id="themeLabel">Mode sombre</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">iOS 16+ · 100 % hors-ligne · Zéro pub</span>
+          <h1>Dis-moi ce qu'il y a dans ton frigo, je te dis <em>quoi cuisiner ce soir</em>.</h1>
+          <p class="hero-lead">
+            Frigo Chef transforme tes ingrédients déjà présents à la maison en recettes savoureuses,
+            te prévient avant que tes produits n'expirent et calcule chaque euro et kilo sauvé du gaspillage —
+            sans créer de compte et sans quitter ton iPhone.
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#apercu">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.96 1.07.08 2.16-.52 2.82-1.33z"/></svg>
+              Découvrir sur iPhone
+            </a>
+            <a class="btn btn-secondary" href="privacy.html">
+              Confidentialité &amp; Consentement
+            </a>
+          </div>
+
+          <div class="trust-pills">
+            <span class="pill"><strong>Zéro compte</strong> requis</span>
+            <span class="pill"><strong>Apple Vision</strong> sur appareil</span>
+            <span class="pill"><strong>Widget iOS</strong> intégré</span>
+            <span class="pill"><strong>Partage foyer</strong> local</span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="phone-stage">
+            <div class="shot-frame">
+              <img src="assets/screenshots/01-hero-frigo.png" alt="Écran Mon Frigo de Frigo Chef">
+            </div>
+            <div class="shot-frame">
+              <img src="assets/screenshots/02-chef-sauvetage.png" alt="Écran Recettes Chef Sauvetage de Frigo Chef">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Metrics -->
+    <section class="section-tight">
+      <div class="container">
+        <div class="metrics-strip">
+          <div class="metric-card">
+            <div class="metric-value">1 522</div>
+            <div class="metric-label">Ingrédients reconnus avec alias et substitutions</div>
+          </div>
+          <div class="metric-card sage">
+            <div class="metric-value">140</div>
+            <div class="metric-label">Recettes bistro embarquées, disponibles hors-ligne</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value">0 €</div>
+            <div class="metric-label">Aucun compte, aucune pub, aucune revente de données</div>
+          </div>
+          <div class="metric-card sage">
+            <div class="metric-value">7 jours</div>
+            <div class="metric-label">D'essai gratuit pour explorer Frigo Chef Premium</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section" id="fonctionnalites">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow eyebrow-warm">Pensé pour le vrai quotidien</span>
+          <h2>Un carnet de marché intelligent dans ta poche</h2>
+          <p>
+            Chaque écran est conçu pour te faire gagner du temps en rentrant des courses
+            et t'inspirer en moins de 30 secondes devant ton frigo ouvert.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="3"/><line x1="5" y1="10" x2="19" y2="10"/><line x1="9" y1="6" x2="9" y2="7"/><line x1="9" y1="14" x2="9" y2="17"/></svg>
+            </div>
+            <h3>Inventaire par zones &amp; fraîcheur</h3>
+            <p>
+              Classe tes produits entre Frigo, Congélateur et Placard. Une jauge visuelle de fraîcheur et
+              des alertes DLC illimitées mettent en avant ce qu'il faut cuisiner en priorité.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="feature-icon sage">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><line x1="7" y1="12" x2="17" y2="12"/></svg>
+            </div>
+            <h3>Scan code-barres &amp; OCR Apple Vision</h3>
+            <p>
+              Scanne un code-barres (Open Food Facts + cache local), photographie une date limite de
+              consommation, un ticket de caisse ou ajoute plusieurs aliments d'une phrase naturelle.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="feature-icon amber">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c2 3 4 4.5 4 8a4 4 0 0 1-8 0c0-1.6.6-3 1.5-4.3"/><path d="M12 22a7 7 0 0 0 7-7c0-4-3-7-5-9"/></svg>
+            </div>
+            <h3>Mode « Chef Sauvetage »</h3>
+            <p>
+              Priorise automatiquement les recettes qui utilisent tes ingrédients proches de la DLC,
+              tient compte de ton fond de placard, de tes régimes et propose des substitutions malignes.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 1.5"/><path d="M9 2h6"/></svg>
+            </div>
+            <h3>Studio de cuisson pas-à-pas</h3>
+            <p>
+              Cuisine mains libres avec détection automatique des minuteurs d'étapes, lecture vocale,
+              ajustement des portions, déduction automatique du stock et gestion des restes.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="feature-icon sage">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </div>
+            <h3>Plan de repas &amp; courses par rayons</h3>
+            <p>
+              Génère ton planning hebdomadaire intelligent à partir de ton stock, consolide uniquement
+              les ingrédients manquants triés par rayon et partage ton foyer via un fichier <code>.frigochef</code>.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="feature-icon amber">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+            </div>
+            <h3>Impact anti-gaspi &amp; Widget iOS</h3>
+            <p>
+              Visualise chaque mois les kilos sauvés, les euros économisés et le CO₂e évité. Garde un œil
+              sur « Ce soir dans ton frigo » directement depuis l'écran d'accueil iPhone.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- App Store Screenshots Gallery -->
+    <section class="section gallery-band" id="apercu">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Aperçu de l'application</span>
+          <h2>L'élégance d'un carnet bistro, la vitesse d'une app native SwiftUI</h2>
+          <p>
+            Pensée pour iOS en modes Clair (<em>Crème &amp; Sauge</em>) et Sombre (<em>Ardoise &amp; Cuivre</em>),
+            avec prise en charge complète de Dynamic Type et de l'accessibilité.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item" style="margin:0">
+            <img src="assets/screenshots/01-hero-frigo.png" alt="Inventaire du frigo avec jauge de fraîcheur et alertes DLC" loading="lazy">
+            <figcaption class="gallery-caption"><strong>Mon Frigo</strong><span>Alertes fraîcheur &amp; zones</span></figcaption>
+          </figure>
+          <figure class="gallery-item" style="margin:0">
+            <img src="assets/screenshots/02-chef-sauvetage.png" alt="Mode Chef Sauvetage et suggestions de recettes" loading="lazy">
+            <figcaption class="gallery-caption"><strong>Chef Sauvetage</strong><span>Recettes par compatibilité</span></figcaption>
+          </figure>
+          <figure class="gallery-item" style="margin:0">
+            <img src="assets/screenshots/03-scan-vision.png" alt="Scan code-barres, OCR DLC, ticket et ajout naturel" loading="lazy">
+            <figcaption class="gallery-caption"><strong>Scan &amp; Vision OCR</strong><span>100 % sur appareil</span></figcaption>
+          </figure>
+          <figure class="gallery-item" style="margin:0">
+            <img src="assets/screenshots/04-studio-cuisson.png" alt="Studio de cuisson pas-à-pas avec minuteurs et lecture vocale" loading="lazy">
+            <figcaption class="gallery-caption"><strong>Studio Cuisson</strong><span>Minuteurs &amp; voix</span></figcaption>
+          </figure>
+          <figure class="gallery-item" style="margin:0">
+            <img src="assets/screenshots/05-plan-courses.png" alt="Plan de repas hebdomadaire et liste de courses par rayons" loading="lazy">
+            <figcaption class="gallery-caption"><strong>Plan &amp; Courses</strong><span>Semaine optimisée</span></figcaption>
+          </figure>
+          <figure class="gallery-item" style="margin:0">
+            <img src="assets/screenshots/06-impact-widget.png" alt="Tableau d'impact anti-gaspi et Widget iOS" loading="lazy">
+            <figcaption class="gallery-caption"><strong>Impact &amp; Widget</strong><span>kg · € · CO₂e sauvés</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section" id="tarifs">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow eyebrow-warm">Modèle freemium transparent</span>
+          <h2>Gratuit au quotidien, Premium pour tout débloquer</h2>
+          <p>
+            Démarre sans carte bancaire et sans créer de compte. Passe à Premium quand tu veux
+            avec 7 jours d'essai gratuit, annulables à tout moment dans tes réglages Apple.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <div class="card price-card">
+            <h3>Gratuit</h3>
+            <div class="price-amount">0 €</div>
+            <div class="price-sub">Pour toujours · sans inscription</div>
+            <ul class="check-list">
+              <li><span class="check-dot">✓</span><span>Inventaire multi-zones, jauge fraîcheur &amp; ajout rapide naturel</span></li>
+              <li><span class="check-dot">✓</span><span>Alertes de péremption illimitées avec recettes sauvables</span></li>
+              <li><span class="check-dot">✓</span><span>Mode « Chef Sauvetage », fond de placard &amp; substitutions</span></li>
+              <li><span class="check-dot">✓</span><span>Studio cuisson (minuteurs, voix, déduction &amp; restes)</span></li>
+              <li><span class="check-dot">✓</span><span>5 recettes consultées / jour et 10 scans code-barres ou OCR / jour</span></li>
+              <li><span class="check-dot">✓</span><span>Carnet de recettes personnelles, courses, partage foyer &amp; Widget iOS</span></li>
+            </ul>
+          </div>
+
+          <div class="card price-card featured">
+            <span class="price-badge">Essai gratuit 7 jours</span>
+            <h3>Frigo Chef Premium</h3>
+            <div class="price-amount">39,99 € <span style="font-size:1rem;font-weight:500;color:var(--muted)">/ an</span></div>
+            <div class="price-sub">Ou 4,99 € / mois · ≈ 2 mois offerts avec la formule annuelle</div>
+            <ul class="check-list">
+              <li><span class="check-dot">✓</span><span><strong>Recettes illimitées</strong> chaque jour (catalogue + recettes personnelles)</span></li>
+              <li><span class="check-dot">✓</span><span><strong>Scans illimités</strong> code-barres, DLC, tickets de caisse &amp; photos</span></li>
+              <li><span class="check-dot">✓</span><span><strong>Plan de repas hebdomadaire intelligent</strong> adapté à ton frigo</span></li>
+              <li><span class="check-dot">✓</span><span><strong>Liste de courses consolidée</strong> générée en un tap depuis le plan</span></li>
+              <li><span class="check-dot">✓</span><span>Tableau d'impact anti-gaspi complet (kg, €, kg CO₂e)</span></li>
+              <li><span class="check-dot">✓</span><span>Soutien direct d'une application indépendante, 100 % privée</span></li>
+            </ul>
+            <a class="btn btn-primary" href="#support" style="margin-top:auto">Géré par Apple StoreKit 2</a>
+          </div>
+        </div>
+
+        <p class="pricing-footnote">
+          Le paiement est prélevé sur ton compte Apple à la fin de la période d'essai de 7 jours.
+          L'abonnement se renouvelle automatiquement sauf résiliation au moins 24 heures avant la fin de la période en cours
+          dans <em>Réglages iOS ▸ Identifiant Apple ▸ Abonnements</em>. Voir nos
+          <a href="privacy.html#cgu">Conditions d'utilisation</a> et notre
+          <a href="privacy.html">Politique de confidentialité</a>.
+        </p>
+      </div>
+    </section>
+
+    <!-- Support & FAQ -->
+    <section class="section" id="support" style="padding-top: 24px;">
+      <div class="container container-narrow">
+        <div class="section-header">
+          <span class="eyebrow">Assistance &amp; FAQ</span>
+          <h2>Besoin d'aide ?</h2>
+          <p>Les réponses aux questions les plus fréquentes sur Frigo Chef et la gestion de tes données.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Frigo Chef fonctionne-t-il vraiment sans connexion Internet ?</summary>
+            <p>
+              Oui. Les 1 522 ingrédients, les 140 recettes, la reconnaissance OCR Apple Vision (DLC, tickets, photos)
+              et tout ton inventaire fonctionnent 100 % hors-ligne. Seul le scan d'un code-barres jamais scanné auparavant
+              interroge la base ouverte Open Food Facts, puis le résultat est mis en cache sur ton iPhone.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Comment partager mon frigo avec mon foyer sans compte ?</summary>
+            <p>
+              Dans <em>Réglages ▸ Partage du foyer</em>, exporte ton inventaire et ta liste de courses dans un fichier
+              <code>.frigochef</code> et envoie-le par AirDrop ou Messages. L'autre iPhone l'importe en un tap, sans serveur.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Comment résilier ou restaurer mon abonnement Premium ?</summary>
+            <p>
+              Les abonnements sont gérés directement par Apple : ouvre <em>Réglages iOS ▸ ton nom ▸ Abonnements ▸ Frigo Chef</em>
+              pour modifier ou annuler. Tu peux aussi restaurer un achat depuis <em>Réglages ▸ Restaurer mes achats</em> dans l'app.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Comment effacer toutes mes données ?</summary>
+            <p>
+              Comme aucune donnée personnelle n'est envoyée sur un serveur, il suffit d'aller dans
+              <em>Réglages ▸ Réinitialiser mon frigo</em> (ou de supprimer l'application) pour tout effacer instantanément.
+            </p>
+          </details>
+        </div>
+
+        <div class="support-box">
+          <div>
+            <h3 style="margin-bottom:4px;">Contacter le développeur</h3>
+            <p style="margin:0;color:var(--muted);font-size:0.94rem;">
+              Une question, un bug ou une idée de recette ? Réponse directe par e-mail sous 48 h ouvrées.
+            </p>
+          </div>
+          <a class="btn btn-primary btn-sm" href="mailto:abdelhafid.younes@gmail.com?subject=Support%20Frigo%20Chef">
+            abdelhafid.younes@gmail.com
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 Frigo Chef · Développé par Abdelhafid Younes.</div>
+      <div class="footer-links">
+        <a href="privacy.html">Politique de confidentialité</a>
+        <a href="privacy.html#consentement">Consentements &amp; Permissions</a>
+        <a href="privacy.html#cgu">Conditions d'utilisation</a>
+        <a href="#support">Support</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const btn = document.getElementById('themeToggle');
+      const label = document.getElementById('themeLabel');
+      const saved = localStorage.getItem('fc-theme');
+      if (saved === 'dark' || saved === 'light') {
+        root.setAttribute('data-theme', saved);
+      }
+      function isDark() {
+        const attr = root.getAttribute('data-theme');
+        if (attr) return attr === 'dark';
+        return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      }
+      function syncLabel() {
+        label.textContent = isDark() ? 'Mode clair' : 'Mode sombre';
+      }
+      syncLabel();
+      btn.addEventListener('click', function () {
+        const next = isDark() ? 'light' : 'dark';
+        root.setAttribute('data-theme', next);
+        localStorage.setItem('fc-theme', next);
+        syncLabel();
+      });
+    })();
+  </script>
+</body>
+</html>

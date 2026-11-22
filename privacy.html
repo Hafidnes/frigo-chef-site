@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Politique de confidentialité, Consentement &amp; CGU — Frigo Chef</title>
+  <meta name="description" content="Politique de confidentialité, gestion des consentements iOS (RGPD) et Conditions Générales d'Utilisation de l'application iOS Frigo Chef. 100 % local, zéro compte, zéro traceur.">
+  <meta name="theme-color" content="#FAF7F2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141513" media="(prefers-color-scheme: dark)">
+  <link rel="icon" type="image/png" href="assets/app-icon.png">
+  <link rel="apple-touch-icon" href="assets/app-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <img class="brand-icon" src="assets/app-icon.png" alt="Icône Frigo Chef" width="38" height="38">
+        <span>Frigo Chef</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="index.html#fonctionnalites">Fonctionnalités</a>
+        <a href="index.html#tarifs">Tarifs</a>
+        <a href="index.html#support">Support</a>
+        <a href="privacy.html" aria-current="page">Confidentialité &amp; Consentement</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Basculer le thème clair ou sombre">
+          <span id="themeLabel">Mode sombre</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="legal-hero">
+      <div class="container container-narrow">
+        <span class="eyebrow">Transparence &amp; RGPD</span>
+        <h1>Confidentialité, Consentement &amp; Conditions d'utilisation</h1>
+        <p class="legal-meta">
+          Application iOS <strong>Frigo Chef</strong> (<code>com.abdelhafidyounes.FrigoChef</code>) ·
+          Éditeur : Abdelhafid Younes · Dernière mise à jour : 22 novembre 2026
+        </p>
+
+        <div class="privacy-pillars">
+          <div class="pillar">
+            <strong>Zéro compte</strong>
+            <span>Aucune inscription, aucun mot de passe, aucune collecte d'identité.</span>
+          </div>
+          <div class="pillar">
+            <strong>100 % sur ton iPhone</strong>
+            <span>Stockage local Core Data &amp; App Group uniquement sur ton appareil.</span>
+          </div>
+          <div class="pillar">
+            <strong>Zéro pub · Zéro tracking</strong>
+            <span>Aucun SDK publicitaire, aucun traceur analytique tiers, aucun cookie.</span>
+          </div>
+          <div class="pillar">
+            <strong>Contrôle total</strong>
+            <span>Consentements iOS révocables et effacement complet en un geste.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-tight">
+      <div class="container container-narrow">
+        <nav class="legal-toc" aria-label="Sommaire">
+          <a href="#confidentialite">1. Politique de confidentialité</a>
+          <a href="#consentement">2. Consentements &amp; Permissions iOS</a>
+          <a href="#tiers">3. Services externes</a>
+          <a href="#rgpd">4. Vos droits RGPD</a>
+          <a href="#cgu">5. Conditions d'utilisation (CGU)</a>
+          <a href="#contact">6. Contact</a>
+        </nav>
+
+        <!-- 1. Confidentialité -->
+        <article class="legal-section" id="confidentialite">
+          <h2>1. Politique de confidentialité</h2>
+          <p>
+            <strong>Frigo Chef</strong> est conçue selon le principe de confidentialité par défaut (<em>Privacy by Design</em>).
+            L'application fonctionne localement sur votre iPhone, sans serveur propriétaire et sans création de compte utilisateur.
+          </p>
+          <h3>Données conservées uniquement sur votre appareil</h3>
+          <ul>
+            <li><strong>Inventaire alimentaire</strong> : noms des produits, quantités, zones de stockage (frigo, congélateur, placard) et dates limites de consommation (DLC).</li>
+            <li><strong>Préférences culinaires</strong> : régimes alimentaires, fond de placard, limite calorique et recettes personnelles.</li>
+            <li><strong>Organisation &amp; anti-gaspi</strong> : liste de courses, plan de repas hebdomadaire, statistiques d'impact (kg, €, CO₂e) et cache local des codes-barres déjà scannés.</li>
+            <li><strong>Instantané du widget</strong> : résumé minimal partagé exclusivement entre l'app et son extension WidgetKit via le conteneur local sécurisé App Group (<code>group.com.abdelhafidyounes.FrigoChef</code>).</li>
+          </ul>
+          <p>
+            Nous ne collectons, ne transmettons et ne vendons <strong>aucune donnée personnelle</strong>.
+            L'application n'intègre aucun traceur publicitaire, outil de profilage, ni SDK d'analytique comportementale
+            (<code>NSPrivacyTracking = false</code>).
+          </p>
+        </article>
+
+        <!-- 2. Consentement & Permissions -->
+        <article class="legal-section" id="consentement">
+          <h2>2. Gestion des consentements &amp; permissions iOS</h2>
+          <p>
+            Frigo Chef ne demande des autorisations système qu'au moment précis où vous utilisez la fonctionnalité concernée.
+            Chaque consentement est <strong>facultatif</strong> et peut être retiré à tout moment dans les réglages d'iOS.
+          </p>
+
+          <table class="consent-table">
+            <thead>
+              <tr>
+                <th>Autorisation / Traitement</th>
+                <th>Finalité exacte</th>
+                <th>Traitement</th>
+                <th>Révocation</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Caméra</strong><br><code>NSCameraUsageDescription</code></td>
+                <td>Scan des codes-barres, lecture OCR des DLC, tickets de caisse et reconnaissance visuelle d'aliments via Apple Vision.</td>
+                <td><span class="tag-local">100 % sur appareil</span></td>
+                <td><em>Réglages iOS ▸ Frigo Chef ▸ Appareil photo</em></td>
+              </tr>
+              <tr>
+                <td><strong>Notifications locales</strong></td>
+                <td>Rappels sur les aliments arrivant bientôt à expiration (alertes DLC). Aucun serveur de push distant.</td>
+                <td><span class="tag-local">100 % sur appareil</span></td>
+                <td><em>Réglages iOS ▸ Frigo Chef ▸ Notifications</em></td>
+              </tr>
+              <tr>
+                <td><strong>Sélection photo</strong><br>(PhotosPicker iOS)</td>
+                <td>Analyse OCR ponctuelle d'une image choisie manuellement. L'app n'accède jamais au reste de votre photothèque.</td>
+                <td><span class="tag-local">100 % sur appareil</span></td>
+                <td>Sélection ponctuelle uniquement</td>
+              </tr>
+              <tr>
+                <td><strong>Recherche code-barres</strong><br>(Open Food Facts)</td>
+                <td>Envoi du numéro de code-barres scanné uniquement si le produit est absent du cache local, pour récupérer son nom et sa catégorie.</td>
+                <td><span class="tag-opt">Code-barres seul</span></td>
+                <td>Saisie manuelle ou mode avion disponible à tout moment</td>
+              </tr>
+              <tr>
+                <td><strong>Partage foyer</strong><br>(<code>.frigochef</code>)</td>
+                <td>Export volontaire d'un fichier JSON local via la feuille de partage iOS (AirDrop, Messages, Mail) vers la personne de votre choix.</td>
+                <td><span class="tag-local">Initié par vous</span></td>
+                <td>Aucun transfert automatique</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <p style="margin-top:16px;">
+            <strong>Consentement aux achats intégrés :</strong> l'activation de l'essai gratuit de 7 jours ou d'un abonnement
+            Frigo Chef Premium requiert votre confirmation explicite via Face ID, Touch ID ou votre mot de passe Apple (StoreKit 2).
+          </p>
+        </article>
+
+        <!-- 3. Services externes -->
+        <article class="legal-section" id="tiers">
+          <h2>3. Services externes strictement nécessaires</h2>
+          <ul>
+            <li>
+              <strong>Open Food Facts (API publique v2)</strong> : lorsqu'un code-barres est scanné et ne figure pas encore
+              dans votre cache Core Data, seul l'identifiant EAN/UPC du produit est transmis à l'association à but non lucratif
+              <a href="https://world.openfoodfacts.org/terms-of-use" target="_blank" rel="noopener noreferrer">Open Food Facts</a>.
+              Aucune donnée personnelle ni identifiant publicitaire n'est joint à la requête.
+            </li>
+            <li>
+              <strong>Apple App Store &amp; StoreKit 2</strong> : la facturation, la gestion des essais gratuits, les renouvellements
+              et les remboursements des abonnements Frigo Chef Premium sont traités exclusivement par Apple selon la
+              <a href="https://www.apple.com/fr/legal/privacy/" target="_blank" rel="noopener noreferrer">Politique de confidentialité d'Apple</a>.
+              L'éditeur n'a jamais accès à vos coordonnées bancaires.
+            </li>
+          </ul>
+        </article>
+
+        <!-- 4. Droits RGPD -->
+        <article class="legal-section" id="rgpd">
+          <h2>4. Vos droits (RGPD &amp; réglementation européenne)</h2>
+          <p>
+            Conformément au Règlement Général sur la Protection des Données (RGPD — UE 2016/679), vous disposez d'un contrôle
+            direct et immédiat sur l'ensemble de vos données locales :
+          </p>
+          <ul>
+            <li><strong>Droit d'accès et de rectification</strong> : consultez et modifiez à tout moment vos produits, DLC, recettes et préférences directement dans l'application.</li>
+            <li><strong>Droit à la portabilité</strong> : exportez votre inventaire et votre liste de courses au format ouvert JSON (<code>.frigochef</code>) depuis <em>Réglages ▸ Exporter mon frigo</em>.</li>
+            <li><strong>Droit à l'effacement</strong> : supprimez définitivement l'intégralité de vos données locales en un geste via <em>Réglages ▸ Réinitialiser mon frigo</em>, ou en désinstallant l'application.</li>
+            <li><strong>Retrait du consentement</strong> : modifiez vos autorisations Caméra et Notifications à tout moment dans les réglages d'iOS.</li>
+          </ul>
+          <p>
+            Vous conservez également le droit d'introduire une réclamation auprès de l'autorité de contrôle compétente
+            (en France, la <a href="https://www.cnil.fr" target="_blank" rel="noopener noreferrer">CNIL</a>).
+          </p>
+        </article>
+
+        <!-- 5. CGU -->
+        <article class="legal-section" id="cgu">
+          <h2>5. Conditions Générales d'Utilisation (CGU)</h2>
+          <p>
+            L'utilisation de l'application <strong>Frigo Chef</strong> implique l'acceptation pleine et entière des présentes conditions.
+          </p>
+
+          <h3>Objet &amp; avertissement alimentaire</h3>
+          <div class="callout-warn">
+            <strong>Sécurité alimentaire :</strong> Frigo Chef propose un suivi d'inventaire et des suggestions culinaires
+            à titre purement indicatif. Vérifiez toujours visuellement, olfactivement et sur l'emballage d'origine les dates
+            limites de consommation (DLC), les conditions de conservation et les allergènes éventuels avant de consommer ou cuisiner un aliment.
+          </div>
+          <p>
+            Les informations nutritionnelles, estimations anti-gaspi (poids, économies en euros, équivalent CO₂e) et résultats
+            de lecture OCR (DLC, tickets de caisse) sont des aides pratiques pouvant nécessiter une vérification manuelle.
+          </p>
+
+          <h3>Abonnement Frigo Chef Premium</h3>
+          <ul>
+            <li><strong>Offres disponibles</strong> : abonnement mensuel à <strong>4,99 € / mois</strong> ou annuel à <strong>39,99 € / an</strong> (tarifs indicatifs en zone euro, le prix exact affiché dans l'App Store faisant foi).</li>
+            <li><strong>Essai gratuit</strong> : un essai gratuit de <strong>7 jours</strong> peut être proposé aux nouveaux abonnés. Toute portion inutilisée de l'essai prend fin lors de la souscription.</li>
+            <li><strong>Renouvellement automatique</strong> : l'abonnement est facturé sur votre compte Apple à la confirmation de l'achat (ou à l'issue de l'essai gratuit) et se renouvelle automatiquement pour une durée identique, sauf annulation au moins 24 heures avant la fin de la période en cours.</li>
+            <li><strong>Gestion et résiliation</strong> : vous pouvez gérer ou annuler votre abonnement à tout moment dans <em>Réglages iOS ▸ Identifiant Apple ▸ Abonnements</em>.</li>
+          </ul>
+
+          <h3>Propriété intellectuelle</h3>
+          <p>
+            L'interface, l'identité visuelle « Bistro du Marché », les textes, le code source et le catalogue intégré
+            de Frigo Chef sont la propriété de l'éditeur. Les recettes personnelles que vous créez dans l'application
+            vous appartiennent intégralement.
+          </p>
+        </article>
+
+        <!-- 6. Contact -->
+        <article class="legal-section" id="contact">
+          <h2>6. Contact &amp; Éditeur</h2>
+          <p>
+            Pour toute question relative à la confidentialité, au consentement, au RGPD ou aux présentes conditions d'utilisation,
+            vous pouvez contacter l'éditeur directement :
+          </p>
+          <p>
+            <strong>Abdelhafid Younes — Frigo Chef</strong><br>
+            E-mail : <a href="mailto:abdelhafid.younes@gmail.com">abdelhafid.younes@gmail.com</a>
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2026 Frigo Chef · Développé par Abdelhafid Younes.</div>
+      <div class="footer-links">
+        <a href="index.html">Page commerciale</a>
+        <a href="index.html#tarifs">Tarifs</a>
+        <a href="index.html#support">Support</a>
+        <a href="#cgu">CGU</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const btn = document.getElementById('themeToggle');
+      const label = document.getElementById('themeLabel');
+      const saved = localStorage.getItem('fc-theme');
+      if (saved === 'dark' || saved === 'light') {
+        root.setAttribute('data-theme', saved);
+      }
+      function isDark() {
+        const attr = root.getAttribute('data-theme');
+        if (attr) return attr === 'dark';
+        return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      }
+      function syncLabel() {
+        label.textContent = isDark() ? 'Mode clair' : 'Mode sombre';
+      }
+      syncLabel();
+      btn.addEventListener('click', function () {
+        const next = isDark() ? 'light' : 'dark';
+        root.setAttribute('data-theme', next);
+        localStorage.setItem('fc-theme', next);
+        syncLabel();
+      });
+    })();
+  </script>
+</body>
+</html>
