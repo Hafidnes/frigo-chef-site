@@ -59,8 +59,8 @@
             <span>Stockage local Core Data &amp; App Group uniquement sur ton appareil.</span>
           </div>
           <div class="pillar">
-            <strong>Zéro pub · Zéro tracking</strong>
-            <span>Aucun SDK publicitaire, aucun traceur analytique tiers, aucun cookie.</span>
+            <strong>Zéro pub · Zéro pistage</strong>
+            <span>Aucun SDK publicitaire, aucun suivi inter-apps, aucun profilage commercial.</span>
           </div>
           <div class="pillar">
             <strong>Contrôle total</strong>
@@ -96,9 +96,8 @@
             <li><strong>Instantané du widget</strong> : résumé minimal partagé exclusivement entre l'app et son extension WidgetKit via le conteneur local sécurisé App Group (<code>group.com.abdelhafidyounes.FrigoChef</code>).</li>
           </ul>
           <p>
-            Nous ne collectons, ne transmettons et ne vendons <strong>aucune donnée personnelle</strong>.
-            L'application n'intègre aucun traceur publicitaire, outil de profilage, ni SDK d'analytique comportementale
-            (<code>NSPrivacyTracking = false</code>).
+            Nous ne vendons <strong>aucune donnée personnelle</strong> et n'intégrons aucun traceur publicitaire ni suivi inter-applications
+            (<code>NSPrivacyTracking = false</code>). Seuls des diagnostics techniques anonymisés (Sentry UE), des statistiques d'usage anonymisées désactivables dans Réglages (PostHog UE) et la gestion des abonnements (RevenueCat / StoreKit) sont utilisés — sans jamais transmettre vos ingrédients ni votre identité.
           </p>
         </article>
 
@@ -170,10 +169,16 @@
               Aucune donnée personnelle ni identifiant publicitaire n'est joint à la requête.
             </li>
             <li>
-              <strong>Apple App Store &amp; StoreKit 2</strong> : la facturation, la gestion des essais gratuits, les renouvellements
-              et les remboursements des abonnements Frigo Chef Premium sont traités exclusivement par Apple selon la
+              <strong>Apple App Store, StoreKit 2 &amp; RevenueCat</strong> : la facturation, les essais gratuits, les renouvellements
+              et les remboursements des abonnements Frigo Chef Premium sont traités par Apple selon la
               <a href="https://www.apple.com/fr/legal/privacy/" target="_blank" rel="noopener noreferrer">Politique de confidentialité d'Apple</a>.
-              L'éditeur n'a jamais accès à vos coordonnées bancaires.
+              <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer">RevenueCat</a> est utilisé uniquement pour synchroniser l'état d'abonnement (identifiant anonyme d'installation, aucune donnée bancaire).
+            </li>
+            <li>
+              <strong>Sentry (hébergement UE — Allemagne)</strong> : collecte de rapports techniques de plantages et performances sans données personnelles (<code>sendDefaultPii = false</code>) afin d'améliorer la stabilité. Désactivable dans <em>Réglages ▸ Rapports de plantages</em>.
+            </li>
+            <li>
+              <strong>PostHog (hébergement UE — Francfort)</strong> : mesure d'usage agrégée et anonymisée (écrans consultés, événements techniques) sans jamais transmettre le contenu de votre frigo ni votre identité. Désactivable à tout moment dans <em>Réglages ▸ Mesure d'usage anonymisée</em>.
             </li>
           </ul>
         </article>
